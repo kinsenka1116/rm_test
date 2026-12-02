@@ -1,6 +1,6 @@
 #pragma once
 
-#include "outpost/input.hpp"
+#include "../input.hpp"
 
 namespace PnP {
 

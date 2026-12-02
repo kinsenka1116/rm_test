@@ -1,8 +1,8 @@
-#include "outpost/pnp/image_process.hpp"
-#include "outpost/filter.hpp"
-#include "outpost/fitting.hpp"
-#include "outpost/output.hpp"
-#include "outpost/tools.hpp"
+#include "pnp/image_process.hpp"
+#include "filter.hpp"
+#include "fitting.hpp"
+#include "output.hpp"
+#include "tools.hpp"
 
 #include <opencv2/highgui.hpp>
 #include <opencv2/videoio.hpp>
@@ -52,7 +52,6 @@ bool fitting_failed(const std::exception& error) {
 
 bool update_model(double time_s, const cv::Vec3d& coordinate) {
     if (last_center && !tools::Same_aim(coordinate, *last_center)) {
-        std::cout << "切换装甲板\n";
         if (tools::check_fitting(model.data, fps)) {
             try {
                 model.start();

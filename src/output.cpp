@@ -1,4 +1,4 @@
-#include "outpost/output.hpp"
+#include "output.hpp"
 
 #include <algorithm>
 #include <charconv>

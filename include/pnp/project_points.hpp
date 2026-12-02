@@ -1,6 +1,6 @@
 #pragma once
 
-#include "outpost/pnp/solve_pnp.hpp"
+#include "pnp/solve_pnp.hpp"
 
 #include <optional>
 

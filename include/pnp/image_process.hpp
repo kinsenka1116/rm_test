@@ -1,6 +1,6 @@
 #pragma once
 
-#include "outpost/pnp/find_aim.hpp"
+#include "pnp/find_aim.hpp"
 
 #include <string>
 #include <variant>

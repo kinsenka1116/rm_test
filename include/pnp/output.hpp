@@ -1,7 +1,7 @@
 #pragma once
 
-#include "outpost/output.hpp"
-#include "outpost/pnp/project_points.hpp"
+#include "../output.hpp"
+#include "pnp/project_points.hpp"
 
 #include <string>
 

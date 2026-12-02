@@ -1,7 +1,7 @@
-#include "outpost/tools.hpp"
+#include "tools.hpp"
 
-#include "outpost/constants.hpp"
-#include "outpost/pnp/project_points.hpp"
+#include "constants.hpp"
+#include "pnp/project_points.hpp"
 
 namespace tools {
 

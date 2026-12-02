@@ -1,7 +1,7 @@
-#include "outpost/pnp/output.hpp"
+#include "pnp/output.hpp"
 
-#include "outpost/constants.hpp"
-#include "outpost/pnp/tools.hpp"
+#include "constants.hpp"
+#include "pnp/tools.hpp"
 
 #include <opencv2/imgcodecs.hpp>
 

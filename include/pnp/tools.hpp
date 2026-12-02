@@ -1,7 +1,7 @@
 #pragma once
 
-#include "outpost/pnp/project_points.hpp"
-#include "outpost/tools.hpp"
+#include "pnp/project_points.hpp"
+#include "../tools.hpp"
 
 namespace PnP {
 

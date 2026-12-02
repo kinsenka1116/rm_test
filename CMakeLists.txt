@@ -3,17 +3,8 @@ project(outpost LANGUAGES CXX)
 
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-find_package(OpenCV CONFIG REQUIRED
-    COMPONENTS core imgproc imgcodecs highgui videoio
-    OPTIONAL_COMPONENTS calib3d geometry
-)
-if(NOT OpenCV_calib3d_FOUND AND NOT OpenCV_geometry_FOUND)
-    message(FATAL_ERROR "OpenCV must provide calib3d (4.x) or geometry (5.x).")
-endif()
+find_package(OpenCV CONFIG REQUIRED)
 
-if(MSVC)
-    add_compile_options(/utf-8)
-endif()
 
 add_library(outpost_core STATIC
     src/filter.cpp

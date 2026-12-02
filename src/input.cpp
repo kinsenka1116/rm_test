@@ -1,4 +1,4 @@
-#include "outpost/input.hpp"
+#include "input.hpp"
 
 #include <opencv2/imgcodecs.hpp>
 

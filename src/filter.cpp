@@ -1,7 +1,7 @@
-#include "outpost/filter.hpp"
+#include "filter.hpp"
 
-#include "outpost/constants.hpp"
-#include "outpost/output.hpp"
+#include "constants.hpp"
+#include "output.hpp"
 
 #include <algorithm>
 #include <cmath>

@@ -1,4 +1,4 @@
-#include "outpost/filter.hpp"
+#include "filter.hpp"
 
 #include <exception>
 #include <iostream>

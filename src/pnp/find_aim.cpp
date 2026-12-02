@@ -1,4 +1,4 @@
-#include "outpost/pnp/find_aim.hpp"
+#include "pnp/find_aim.hpp"
 
 #include <opencv2/core/version.hpp>
 #if CV_VERSION_MAJOR >= 5

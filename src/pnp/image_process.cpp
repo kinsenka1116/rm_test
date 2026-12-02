@@ -1,10 +1,10 @@
-#include "outpost/pnp/image_process.hpp"
+#include "pnp/image_process.hpp"
 
-#include "outpost/constants.hpp"
-#include "outpost/pnp/solve_pnp.hpp"
-#include "outpost/pnp/output.hpp"
-#include "outpost/pnp/project_points.hpp"
-#include "outpost/pnp/tools.hpp"
+#include "constants.hpp"
+#include "pnp/solve_pnp.hpp"
+#include "pnp/output.hpp"
+#include "pnp/project_points.hpp"
+#include "pnp/tools.hpp"
 
 #include <opencv2/highgui.hpp>
 #include <opencv2/imgproc.hpp>

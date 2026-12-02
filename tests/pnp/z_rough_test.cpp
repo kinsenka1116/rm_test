@@ -1,9 +1,9 @@
-#include "outpost/constants.hpp"
-#include "outpost/pnp/image_process.hpp"
-#include "outpost/pnp/input.hpp"
-#include "outpost/pnp/output.hpp"
-#include "outpost/pnp/solve_pnp.hpp"
-#include "outpost/output.hpp"
+#include "constants.hpp"
+#include "pnp/image_process.hpp"
+#include "pnp/input.hpp"
+#include "pnp/output.hpp"
+#include "pnp/solve_pnp.hpp"
+#include "output.hpp"
 
 #include <opencv2/highgui.hpp>
 

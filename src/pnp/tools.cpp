@@ -1,6 +1,6 @@
-#include "outpost/pnp/tools.hpp"
+#include "pnp/tools.hpp"
 
-#include "outpost/constants.hpp"
+#include "constants.hpp"
 
 #include <algorithm>
 

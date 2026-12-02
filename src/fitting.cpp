@@ -1,7 +1,7 @@
-#include "outpost/fitting.hpp"
+#include "fitting.hpp"
 
-#include "outpost/constants.hpp"
-#include "outpost/tools.hpp"
+#include "constants.hpp"
+#include "tools.hpp"
 
 #include <algorithm>
 #include <cmath>
