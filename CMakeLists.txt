@@ -28,9 +28,3 @@ target_link_libraries(outpost PRIVATE outpost_core)
 
 add_executable(filter_test tests/filter_test.cpp)
 target_link_libraries(filter_test PRIVATE outpost_core)
-
-add_executable(pnp_z_rough_test tests/pnp/z_rough_test.cpp)
-target_link_libraries(pnp_z_rough_test PRIVATE outpost_core)
-
-add_executable(pnp_single_factor_sensitivity tests/pnp/single_factor_sensitivity.cpp)
-target_link_libraries(pnp_single_factor_sensitivity PRIVATE outpost_core)
